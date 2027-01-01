@@ -1,0 +1,13 @@
+version: 3
+language: it-IT
+inheritance: true
+reviews:
+  auto_review:
+    enabled: true
+    incremental_review: true
+  output:
+    summary:
+      placement: walkthrough
+fun:
+  art: true
+  in_progress_fortune: true
