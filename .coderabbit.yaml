@@ -1,0 +1,7 @@
+version: 2
+language: de
+inheritance: false
+reviews:
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
